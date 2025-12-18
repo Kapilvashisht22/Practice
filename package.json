@@ -1,5 +1,23 @@
 {
   "dependencies": {
     "nodemon": "^3.1.11"
-  }
+  },
+  "name": "practice",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kapilvashisht22/Practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kapilvashisht22/Practice/issues"
+  },
+  "homepage": "https://github.com/Kapilvashisht22/Practice#readme",
+  "description": ""
 }
